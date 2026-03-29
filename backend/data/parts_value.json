@@ -1,0 +1,12 @@
+{
+  "Display Panel": { "avg_inr": 2800, "demand": "High" },
+  "Battery Cell": { "avg_inr": 600, "demand": "High" },
+  "Motherboard": { "avg_inr": 5000, "demand": "Medium" },
+  "Camera Module": { "avg_inr": 1000, "demand": "Medium" },
+  "Charging Port": { "avg_inr": 300, "demand": "High" },
+  "RAM Module": { "avg_inr": 1700, "demand": "Medium" },
+  "Speaker": { "avg_inr": 380, "demand": "Low" },
+  "Back Panel": { "avg_inr": 250, "demand": "Low" },
+  "SSD": { "avg_inr": 3000, "demand": "High" },
+  "GPU": { "avg_inr": 8000, "demand": "High" }
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "name": "TechParts Delhi",
+    "rating": 4.5,
+    "location": "Delhi",
+    "parts": [
+      { "part": "Display Panel", "device": "iPhone 13", "price_inr": 2800, "stock": 5 },
+      { "part": "Battery Cell", "device": "iPhone 13", "price_inr": 600, "stock": 10 },
+      { "part": "Motherboard", "device": "Samsung S21", "price_inr": 4500, "stock": 2 },
+      { "part": "Camera Module", "device": "OnePlus 9", "price_inr": 1200, "stock": 7 },
+      { "part": "Charging Port", "device": "Xiaomi Mi 11", "price_inr": 300, "stock": 15 },
+      { "part": "Display Panel", "device": "Samsung S21", "price_inr": 3200, "stock": 4 }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "GreenSpares Mumbai",
+    "rating": 4.2,
+    "location": "Mumbai",
+    "parts": [
+      { "part": "Display Panel", "device": "iPhone 13", "price_inr": 3100, "stock": 3 },
+      { "part": "Battery Cell", "device": "iPhone 13", "price_inr": 550, "stock": 8 },
+      { "part": "Camera Module", "device": "iPhone 13", "price_inr": 900, "stock": 6 },
+      { "part": "Motherboard", "device": "Dell Laptop", "price_inr": 8000, "stock": 1 },
+      { "part": "RAM Module", "device": "Dell Laptop", "price_inr": 1800, "stock": 5 },
+      { "part": "Charging Port", "device": "Samsung S21", "price_inr": 350, "stock": 12 }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "ReNew Electronics Bengaluru",
+    "rating": 4.8,
+    "location": "Bengaluru",
+    "parts": [
+      { "part": "Display Panel", "device": "iPhone 13", "price_inr": 2650, "stock": 6 },
+      { "part": "Battery Cell", "device": "OnePlus 9", "price_inr": 480, "stock": 9 },
+      { "part": "Motherboard", "device": "iPhone 13", "price_inr": 6500, "stock": 2 },
+      { "part": "Speaker", "device": "Samsung S21", "price_inr": 400, "stock": 10 },
+      { "part": "Back Panel", "device": "Xiaomi Mi 11", "price_inr": 250, "stock": 14 },
+      { "part": "RAM Module", "device": "Dell Laptop", "price_inr": 1600, "stock": 4 }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "CircuitBay Chennai",
+    "rating": 4.0,
+    "location": "Chennai",
+    "parts": [
+      { "part": "Battery Cell", "device": "Samsung S21", "price_inr": 700, "stock": 11 },
+      { "part": "Display Panel", "device": "OnePlus 9", "price_inr": 2200, "stock": 5 },
+      { "part": "Charging Port", "device": "iPhone 13", "price_inr": 450, "stock": 8 },
+      { "part": "Camera Module", "device": "Samsung S21", "price_inr": 1500, "stock": 3 },
+      { "part": "Motherboard", "device": "Xiaomi Mi 11", "price_inr": 3800, "stock": 2 },
+      { "part": "Speaker", "device": "iPhone 13", "price_inr": 350, "stock": 9 }
+    ]
+  }
+]
